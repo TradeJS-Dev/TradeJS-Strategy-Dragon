@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-dragon",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Dragon looks for a reversal after four alternating highs and lows.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
