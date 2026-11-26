@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-dragon",
   "version": "0.1.4",
-  "description": "Bullish and bearish Dragon reversal strategy with four-pivot geometry and projected head-to-hump trendline confirmation for TradeJS.",
+  "description": "Dragon looks for a reversal after four alternating highs and lows.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {

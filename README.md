@@ -1,6 +1,9 @@
 # @tradejs/strategy-dragon
 
-TradeJS strategy plugin providing `Dragon`.
+Dragon looks for a reversal after four alternating highs and lows. It waits
+for price to break the line drawn through points in the pattern.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/dragon).
 
 ## Strategy overview
 
